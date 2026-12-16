@@ -6,7 +6,7 @@
 一括型・積立型・取崩型に分けて整理した図解です。
 「わかっている金額」と「求める金額」の向きと、逆数の関係が見えるようにしています。
 
-記事：[6つの係数を『わかっている金額』と『求める金額』で整理する](https://zukainote.blogspot.com/2026/12/6-coefficients.html)
+記事：[6つの係数](https://zukainote.blogspot.com/2026/12/6-coefficients.html)
 
 ## ファイル
 - `6-coefficients.png`（保存・印刷用）
