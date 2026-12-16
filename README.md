@@ -16,6 +16,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [6つの係数](diagrams/a-life-planning/6-coefficients/)
 - [フラット35 - 基本と条件](diagrams/a-life-planning/flat35-basics/)
 - [フラット35 - 融資](diagrams/a-life-planning/flat35-loan/)
+- [フラット35 - 返済方法と金利引下げ制度](diagrams/a-life-planning/flat35-repayment-rate/)
 
 ## 利用について
 
