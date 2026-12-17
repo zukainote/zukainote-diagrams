@@ -1,11 +1,11 @@
-# 住宅ローンの金利
+# 住宅ローンの金利と返済ルール
 
 分野：A. ライフプランニングと資金計画
 
 住宅ローンの金利タイプ（固定金利型・変動金利型・固定金利選択型）の違いと、
 変動金利型の返済ルール（5年ルール・125％ルール・未払利息）を整理した図解です。
 
-記事：[住宅ローンの金利](https://zukainote.blogspot.com/2026/12/mortgage-rate-types.html)
+記事：[住宅ローンの金利と返済ルール](https://zukainote.blogspot.com/2026/12/mortgage-rate-types.html)
 
 ## ファイル
 - `mortgage-rate-types.png`（保存・印刷用）
