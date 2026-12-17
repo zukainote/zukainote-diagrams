@@ -18,6 +18,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [フラット35 - 融資](diagrams/a-life-planning/flat35-loan/)
 - [フラット35 - 返済方法と金利引下げ制度](diagrams/a-life-planning/flat35-repayment-rate/)
 - [住宅ローンの金利](diagrams/a-life-planning/mortgage-rate-types/)
+- [住宅ローンの金利（3級）](diagrams/a-life-planning/mortgage-rate-types-fp3/)
 
 ## 利用について
 
