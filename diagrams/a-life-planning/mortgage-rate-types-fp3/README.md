@@ -1,10 +1,10 @@
-# 住宅ローンの金利（3級）
+# 住宅ローンの金利タイプ
 
 分野：A. ライフプランニングと資金計画
 
 住宅ローンの金利タイプ（固定金利型・変動金利型・固定金利選択型）の違いを整理した、FP3級向けの図解です。
 
-記事：[住宅ローンの金利（3級）](https://zukainote.blogspot.com/2026/12/mortgage-rate-types-fp3.html)
+記事：[住宅ローンの金利タイプ](https://zukainote.blogspot.com/2026/12/mortgage-rate-types-fp3.html)
 
 ## ファイル
 - `mortgage-rate-types-fp3.png`（保存・印刷用）
