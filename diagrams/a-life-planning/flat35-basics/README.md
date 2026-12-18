@@ -9,8 +9,8 @@
 記事：[フラット35 - 基本と条件](https://zukainote.blogspot.com/2026/12/flat35-basics.html)
 
 ## ファイル
-- `flat35-basics.png`（保存・印刷用）
-- `flat35-basics.excalidraw.md`（Obsidian用元データ。自分用に編集できます）
+- `flat35-basics.png` … 図解の画像（保存・印刷用）
+- `flat35-basics.excalidraw.md` … Excalidraw元データ（Obsidian用・自分用に編集できます）
 
 ## 公式資料・最終確認日
 - 参考：[フラット35公式サイト（住宅金融支援機構）](https://www.flat35.com/loan/index.html)
