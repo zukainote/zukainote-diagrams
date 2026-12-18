@@ -8,8 +8,8 @@
 記事：[フラット35 - 融資](https://zukainote.blogspot.com/2026/12/flat35-loan.html)
 
 ## ファイル
-- `flat35-loan.png`（保存・印刷用）
-- `flat35-loan.excalidraw.md`（Obsidian用元データ。自分用に編集できます）
+- `flat35-loan.png` … 図解の画像（保存・印刷用）
+- `flat35-loan.excalidraw.md` … Excalidraw元データ（Obsidian用・自分用に編集できます）
 
 ## 公式資料・最終確認日
 - 参考：[フラット35公式サイト（住宅金融支援機構）](https://www.flat35.com/loan/index.html)
