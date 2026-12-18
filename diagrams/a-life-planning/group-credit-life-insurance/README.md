@@ -6,8 +6,8 @@
 
 ## ファイル
 
-- `group-credit-life-insurance.png` … 図解の画像
-- `group-credit-life-insurance.excalidraw.md` … Excalidraw元データ（Obsidian用）
+- `group-credit-life-insurance.png` … 図解の画像（保存・印刷用）
+- `group-credit-life-insurance.excalidraw.md` … Excalidraw元データ（Obsidian用・自分用に編集できます）
 
 ## 公式資料・最終確認日
 
