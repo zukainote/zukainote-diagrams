@@ -22,6 +22,7 @@ ObsidianとExcalidrawで図解に整理しています。
 -  [住宅ローンの返済方法](diagrams/a-life-planning/mortgage-repayment-methods/)
 - [団体信用生命保険](diagrams/a-life-planning/group-credit-life-insurance/)
 - [財形貯蓄制度](diagrams/a-life-planning/zaikei-savings/)
+- [リバースモーゲージとリ・バース60](diagrams/a-life-planning/reverse-mortgage-rebirth60/)
 
 ## 利用について
 
