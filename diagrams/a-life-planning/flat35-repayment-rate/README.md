@@ -8,8 +8,8 @@
 記事：[フラット35 - 返済方法と金利引下げ制度](https://zukainote.blogspot.com/2026/12/flat35-repayment-rate.html)
 
 ## ファイル
-- `flat35-repayment-rate.png`（保存・印刷用）
-- `flat35-repayment-rate.excalidraw.md`（Obsidian用元データ。自分用に編集できます）
+- `flat35-repayment-rate.png` … 図解の画像（保存・印刷用）
+- `flat35-repayment-rate.excalidraw.md` … Excalidraw元データ（Obsidian用・自分用に編集できます）
 
 ## 公式資料・最終確認日
 - 参考：[フラット35公式サイト（住宅金融支援機構）](https://www.flat35.com/loan/index.html)
