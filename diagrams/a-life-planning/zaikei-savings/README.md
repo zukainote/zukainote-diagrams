@@ -6,8 +6,8 @@
 
 ## ファイル
 
-- `zaikei-savings.png` … 図解の画像
-- `zaikei-savings.excalidraw.md` … Excalidraw元データ（Obsidian用）
+- `zaikei-savings.png` … 図解の画像（保存・印刷用）
+- `zaikei-savings.excalidraw.md` … Excalidraw元データ（Obsidian用・自分用に編集できます）
 
 ## 公式資料・最終確認日
 
