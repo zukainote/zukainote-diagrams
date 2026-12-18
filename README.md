@@ -19,6 +19,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [フラット35 - 返済方法と金利引下げ制度](diagrams/a-life-planning/flat35-repayment-rate/)
 - [住宅ローンの金利と返済ルール](diagrams/a-life-planning/mortgage-rate-types/)
 - [住宅ローンの金利タイプ](diagrams/a-life-planning/mortgage-rate-types-fp3/)
+-  [住宅ローンの返済方法](diagrams/a-life-planning/mortgage-repayment-methods/)
 - [団体信用生命保険](diagrams/a-life-planning/group-credit-life-insurance/)
 - [財形貯蓄制度](diagrams/a-life-planning/zaikei-savings/)
 
