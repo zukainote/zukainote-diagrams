@@ -9,8 +9,8 @@
 記事：[6つの係数](https://zukainote.blogspot.com/2026/12/6-coefficients.html)
 
 ## ファイル
-- `6-coefficients.png`（保存・印刷用）
-- `6-coefficients.excalidraw.md`（Obsidian用元データ。自分用に編集できます）
+- `6-coefficients.png` … 図解の画像（保存・印刷用）
+- `6-coefficients.excalidraw.md` … Excalidraw元データ（Obsidian用・自分用に編集できます）
 
 ## 公式資料・最終確認日
 - 参考：[日本FP協会](https://www.jafp.or.jp/)／[きんざい（金融財政事情研究会）](https://www.kinzai.or.jp/)
