@@ -2,6 +2,8 @@
 
 日本政策金融公庫の教育一般貸付（国の教育ローン）と、日本学生支援機構（JASSO）の奨学金について、借りる人、金利、金額、返済期間、所得の条件、併用の可否を並べて整理した図解です。
 
+記事：[国の教育ローンと奨学金の違い](https://zukainote.blogspot.com/2026/12/education-loan-and-scholarship.html)
+
 ## ファイル
 
 - `education-loan-and-scholarship.png` … 図解の画像（保存・印刷用）
