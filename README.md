@@ -26,7 +26,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [国の教育ローンと奨学金の違い](diagrams/a-life-planning/education-loan-and-scholarship/)
 - [奨学金制度 - 授業料後払い制度](diagrams/a-life-planning/tuition-postponement-system/)
 - [奨学金制度 - 貸与型と給付型](diagrams/a-life-planning/scholarship-loan-and-grant-types/)
-- [奨学金制度 - 修学支援新制度](diagrams/a-life-planning/scholarship-support-system/)
+- [奨学金制度 - 給付型の支援（返還不要）](diagrams/a-life-planning/scholarship-support-system/)
 
 ## 利用について
 
