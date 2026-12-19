@@ -2,6 +2,8 @@
 
 日本学生支援機構（JASSO）の奨学金について、返還が必要な貸与型（第一種・第二種・入学時特別増額貸与・授業料後払い制度）と、返還不要の給付型・減免（給付奨学金、授業料・入学金の減免）の分かれ方を整理した図解です。
 
+記事：[奨学金制度 - 貸与型と給付型](https://zukainote.blogspot.com/2026/12/scholarship-loan-and-grant-types.html)
+
 ## ファイル
 
 - `scholarship-loan-and-grant-types.png` … 図解の画像（保存・印刷用）
