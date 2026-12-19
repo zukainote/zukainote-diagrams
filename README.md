@@ -25,6 +25,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [リバースモーゲージとリ・バース60](diagrams/a-life-planning/reverse-mortgage-rebirth60/)
 - [国の教育ローンと奨学金の違い](diagrams/a-life-planning/education-loan-and-scholarship/)
 - [奨学金制度 - 授業料後払い制度](diagrams/a-life-planning/tuition-postponement-system/)
+- [奨学金制度 - 貸与型と給付型](diagrams/a-life-planning/scholarship-loan-and-grant-types/)
 
 ## 利用について
 
