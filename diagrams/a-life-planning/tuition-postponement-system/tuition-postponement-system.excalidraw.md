@@ -18,7 +18,7 @@ tags: [excalidraw]
 
 制度の概要 ^sEvBLeFk
 
-令和6年度から始まった制度。第一種奨学金に代わる ^5A7eIWYv
+第一種奨学金に代わる選択肢として設けられた ^5A7eIWYv
 
 無利子の貸与制度 ^EXefqReT
 
@@ -36,9 +36,9 @@ tags: [excalidraw]
 
 内容 ^kVHWunY9
 
-授業料相当額を ^qQ7B697w
+授業料相当額を原則として ^qQ7B697w
 
-機構から学校に振り込む ^ommM30DO
+機構から学校に振り込む（例外あり） ^ommM30DO
 
 希望者に貸与 ^X8yy6Skh
 
@@ -336,7 +336,7 @@ tags: [excalidraw]
 			"type": "text",
 			"x": 24,
 			"y": 224,
-			"width": 375.88800048828125,
+			"width": 336,
 			"height": 23.168,
 			"angle": 0,
 			"strokeColor": "#6b7280",
@@ -350,16 +350,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 376001183,
-			"version": 2,
-			"versionNonce": 1086667055,
+			"version": 30,
+			"versionNonce": 437984161,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797656723499,
-			"link": null,
+			"updated": 1797658929505,
 			"locked": false,
-			"text": "令和6年度から始まった制度。第一種奨学金に代わる",
-			"rawText": "令和6年度から始まった制度。第一種奨学金に代わる",
-			"originalText": "令和6年度から始まった制度。第一種奨学金に代わる",
+			"text": "第一種奨学金に代わる選択肢として設けられた",
+			"rawText": "第一種奨学金に代わる選択肢として設けられた",
+			"originalText": "第一種奨学金に代わる選択肢として設けられた",
 			"fontSize": 16,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
@@ -903,9 +902,9 @@ tags: [excalidraw]
 		{
 			"id": "qQ7B697w",
 			"type": "text",
-			"x": 129,
+			"x": 89,
 			"y": 500,
-			"width": 112,
+			"width": 192,
 			"height": 23.168,
 			"angle": 0,
 			"strokeColor": "#6b7280",
@@ -919,16 +918,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 236719617,
-			"version": 2,
-			"versionNonce": 2032743439,
+			"version": 12,
+			"versionNonce": 1230844879,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797656723499,
-			"link": null,
+			"updated": 1797659107058,
 			"locked": false,
-			"text": "授業料相当額を",
-			"rawText": "授業料相当額を",
-			"originalText": "授業料相当額を",
+			"text": "授業料相当額を原則として",
+			"rawText": "授業料相当額を原則として",
+			"originalText": "授業料相当額を原則として",
 			"fontSize": 16,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "center",
@@ -946,9 +944,9 @@ tags: [excalidraw]
 		{
 			"id": "ommM30DO",
 			"type": "text",
-			"x": 97,
+			"x": 49,
 			"y": 529,
-			"width": 176,
+			"width": 272,
 			"height": 23.168,
 			"angle": 0,
 			"strokeColor": "#6b7280",
@@ -962,16 +960,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 858610935,
-			"version": 2,
-			"versionNonce": 1883183201,
+			"version": 13,
+			"versionNonce": 1787950639,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797656723499,
-			"link": null,
+			"updated": 1797659115797,
 			"locked": false,
-			"text": "機構から学校に振り込む",
-			"rawText": "機構から学校に振り込む",
-			"originalText": "機構から学校に振り込む",
+			"text": "機構から学校に振り込む（例外あり）",
+			"rawText": "機構から学校に振り込む（例外あり）",
+			"originalText": "機構から学校に振り込む（例外あり）",
 			"fontSize": 16,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "center",
@@ -2366,10 +2363,10 @@ tags: [excalidraw]
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": 631.9336330417365,
-		"scrollY": 8.263098831059764,
+		"scrollX": 505.1171875,
+		"scrollY": 28.5546875000001,
 		"zoom": {
-			"value": 1.031447
+			"value": 1
 		},
 		"currentItemRoundness": "round",
 		"gridSize": 20,
