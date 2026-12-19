@@ -2,6 +2,8 @@
 
 日本学生支援機構（JASSO）の授業料後払い制度（貸与型・大学院修士段階）について、対象課程、授業料支援金と生活費奨学金の金額、返還方法、利用条件、第一種・第二種奨学金との併用の可否を整理した図解です。
 
+記事：[奨学金制度 - 授業料後払い制度](https://zukainote.blogspot.com/2026/12/tuition-postponement-system.html)
+
 ## ファイル
 
 - `tuition-postponement-system.png` … 図解の画像（保存・印刷用）
