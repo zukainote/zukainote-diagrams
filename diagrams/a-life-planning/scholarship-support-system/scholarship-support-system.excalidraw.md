@@ -16,7 +16,7 @@ tags: [excalidraw]
 
 1 ^GWC5wplW
 
-給付奨学金（返還不要） ^sEvBLeFk
+給付型の支援（返還不要） ^sEvBLeFk
 
 国の「高等教育の修学支援新制度」の一つ ^5A7eIWYv
 
@@ -395,7 +395,7 @@ tags: [excalidraw]
 			"type": "text",
 			"x": 72,
 			"y": 167,
-			"width": 286,
+			"width": 312,
 			"height": 37.647999999999996,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -416,9 +416,9 @@ tags: [excalidraw]
 			"updated": 1797663032948,
 			"link": null,
 			"locked": false,
-			"text": "給付奨学金（返還不要）",
-			"rawText": "給付奨学金（返還不要）",
-			"originalText": "給付奨学金（返還不要）",
+			"text": "給付型の支援（返還不要）",
+			"rawText": "給付型の支援（返還不要）",
+			"originalText": "給付型の支援（返還不要）",
 			"fontSize": 26,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
