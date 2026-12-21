@@ -33,6 +33,7 @@ ObsidianとExcalidrawで図解に整理しています。
 -  [流動比率](diagrams/a-life-planning/current-ratio/)
 - [当座比率](diagrams/a-life-planning/quick-ratio/)
 - [固定比率](diagrams/a-life-planning/fixed-ratio/)
+- [固定長期適合率](diagrams/a-life-planning/fixed-long-term-ratio/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -40,6 +41,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [流動比率](diagrams/a-life-planning/current-ratio/)
 - [当座比率](diagrams/a-life-planning/quick-ratio/)
 - [固定比率](diagrams/a-life-planning/fixed-ratio/)
+- [固定長期適合率](diagrams/a-life-planning/fixed-long-term-ratio/)
 
 ## 利用について
 
