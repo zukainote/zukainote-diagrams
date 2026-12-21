@@ -9,10 +9,8 @@
 - `equity-ratio.png` … 図解の画像（保存・印刷用）
 - `equity-ratio.excalidraw.md` … Excalidraw元データ（Obsidian用・自分用に編集できます）
 
-## 公式資料・最終確認日
+## 最終確認日
 
-- [日本FP協会](https://www.jafp.or.jp/)
-- [きんざい](https://www.kinzai.or.jp/)
 - 最終確認日：2026年12月21日
 
 利用条件は[トップのREADME](../../../README.md)をご覧ください。
