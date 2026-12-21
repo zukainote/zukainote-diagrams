@@ -29,9 +29,11 @@ ObsidianとExcalidrawで図解に整理しています。
 - [奨学金制度 - 給付型の支援（返還不要）](diagrams/a-life-planning/scholarship-support-system/)
 - [奨学金制度 - 貸与型の支援（返還が必要）](diagrams/a-life-planning/scholarship-loan-types/)
 -  [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
+-  [自己資本比率](diagrams/a-life-planning/equity-ratio/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
+- [自己資本比率](diagrams/a-life-planning/equity-ratio/)
 
 ## 利用について
 
