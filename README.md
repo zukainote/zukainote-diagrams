@@ -32,12 +32,14 @@ ObsidianとExcalidrawで図解に整理しています。
 -  [自己資本比率](diagrams/a-life-planning/equity-ratio/)
 -  [流動比率](diagrams/a-life-planning/current-ratio/)
 - [当座比率](diagrams/a-life-planning/quick-ratio/)
+- [固定比率](diagrams/a-life-planning/fixed-ratio/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
 - [自己資本比率](diagrams/a-life-planning/equity-ratio/)
 - [流動比率](diagrams/a-life-planning/current-ratio/)
 - [当座比率](diagrams/a-life-planning/quick-ratio/)
+- [固定比率](diagrams/a-life-planning/fixed-ratio/)
 
 ## 利用について
 
