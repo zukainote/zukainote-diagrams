@@ -37,6 +37,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [売上債権回転期間](diagrams/a-life-planning/receivables-turnover-period/)
 - [経常運転資金](diagrams/a-life-planning/working-capital/)
 - [損益計算書（P/L）](diagrams/a-life-planning/profit-loss-statement/)
+- [売上高利益率](diagrams/a-life-planning/sales-profit-margin/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -48,6 +49,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [売上債権回転期間](diagrams/a-life-planning/receivables-turnover-period/)
 - [経常運転資金](diagrams/a-life-planning/working-capital/)
 - [損益計算書（P/L）](diagrams/a-life-planning/profit-loss-statement/)
+- [売上高利益率](diagrams/a-life-planning/sales-profit-margin/)
 
 ## 利用について
 
