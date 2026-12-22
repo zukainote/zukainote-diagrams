@@ -10,7 +10,7 @@ tags: [excalidraw]
 # Excalidraw Data
 
 ## Text Elements
-自己資本利益率 ^ujOeHwdF
+自己資本利益率（ROE） ^ujOeHwdF
 
 自己資本利益率（％） ^KdnIizHJ
 
@@ -136,7 +136,7 @@ tags: [excalidraw]
 			"type": "text",
 			"x": 14,
 			"y": 2,
-			"width": 280,
+			"width": 438.03997802734375,
 			"height": 57.92,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -150,16 +150,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 40260663,
-			"version": 11,
-			"versionNonce": 1079503364,
+			"version": 12,
+			"versionNonce": 442452284,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797905381759,
-			"link": null,
+			"updated": 1797916130228,
 			"locked": false,
-			"text": "自己資本利益率",
-			"rawText": "自己資本利益率",
-			"originalText": "自己資本利益率",
+			"text": "自己資本利益率（ROE）",
+			"rawText": "自己資本利益率（ROE）",
+			"originalText": "自己資本利益率（ROE）",
 			"fontSize": 40,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
@@ -330,7 +329,8 @@ tags: [excalidraw]
 			"index": "a4",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "sEvBLeFk",
@@ -1152,7 +1152,8 @@ tags: [excalidraw]
 			"index": "aP",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "psoKqzi4",
@@ -1645,7 +1646,8 @@ tags: [excalidraw]
 			"index": "ab",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "dQAe6NXf",
@@ -1891,7 +1893,8 @@ tags: [excalidraw]
 			"index": "ah",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "ieTpkf01",
@@ -2395,7 +2398,8 @@ tags: [excalidraw]
 			"index": "at",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "sGCCh3m8",
@@ -3068,7 +3072,8 @@ tags: [excalidraw]
 			"index": "b0A",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "Wo5OshpN",
@@ -3165,10 +3170,10 @@ tags: [excalidraw]
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": 659.8124999999998,
-		"scrollY": -767.4453124999998,
+		"scrollX": 1255.0529702146541,
+		"scrollY": 375.6101320887778,
 		"zoom": {
-			"value": 1
+			"value": 0.631015
 		},
 		"currentItemRoundness": "round",
 		"gridSize": 20,
