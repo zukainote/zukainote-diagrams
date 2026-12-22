@@ -43,6 +43,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [自己資本利益率](diagrams/a-life-planning/return-on-equity/)
 - [総資本経常利益率](diagrams/a-life-planning/total-capital-ordinary-profit-ratio/)
 - [変動損益計算書](diagrams/a-life-planning/variable-income-statement/)
+- [限界利益](diagrams/a-life-planning/contribution-margin/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -60,6 +61,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [自己資本利益率](diagrams/a-life-planning/return-on-equity/)
 - [総資本経常利益率](diagrams/a-life-planning/total-capital-ordinary-profit-ratio/)
 - [変動損益計算書](diagrams/a-life-planning/variable-income-statement/)
+- [限界利益](diagrams/a-life-planning/contribution-margin/)
 
 ## 利用について
 
