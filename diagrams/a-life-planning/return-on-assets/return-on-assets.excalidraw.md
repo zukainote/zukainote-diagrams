@@ -58,7 +58,7 @@ tags: [excalidraw]
 
 2.4回 ^2kPnR9zA
 
-総資産から ^fwuCRxGs
+総資産を使って ^fwuCRxGs
 
 どれだけ売上を生み出せるか ^9W8gqcWq
 
@@ -66,7 +66,7 @@ tags: [excalidraw]
 
 11.0％ ^e1CvI5qi
 
-総資産で ^ogkdmtsV
+総資産を使って ^ogkdmtsV
 
 × ^D5gYAEZy
 
@@ -83,7 +83,7 @@ tags: [excalidraw]
 
 水準は業種によって異なる ^4UJYaQXS
 
-どれだけ売上を生み出せるか ^KHs9XkPN
+どれだけ利益を生み出せるか ^KHs9XkPN
 
 %%
 ## Drawing
@@ -1484,9 +1484,9 @@ tags: [excalidraw]
 		{
 			"id": "fwuCRxGs",
 			"type": "text",
-			"x": 311,
+			"x": 295,
 			"y": 1088,
-			"width": 80,
+			"width": 112,
 			"height": 23.168,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -1500,15 +1500,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 69031718,
-			"version": 13,
-			"versionNonce": 1168995588,
+			"version": 22,
+			"versionNonce": 1081698108,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797902641699,
+			"updated": 1797904166928,
 			"locked": false,
-			"text": "総資産から",
-			"rawText": "総資産から",
-			"originalText": "総資産から",
+			"text": "総資産を使って",
+			"rawText": "総資産を使って",
+			"originalText": "総資産を使って",
 			"fontSize": 16,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "center",
@@ -1616,15 +1616,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 313896508,
-			"version": 170,
-			"versionNonce": 1022248380,
+			"version": 175,
+			"versionNonce": 1875714820,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797902641699,
+			"updated": 1797904207763,
 			"locked": false,
-			"text": "どれだけ売上を生み出せるか",
-			"rawText": "どれだけ売上を生み出せるか",
-			"originalText": "どれだけ売上を生み出せるか",
+			"text": "どれだけ利益を生み出せるか",
+			"rawText": "どれだけ利益を生み出せるか",
+			"originalText": "どれだけ利益を生み出せるか",
 			"fontSize": 13.938100961538455,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "center",
@@ -1728,9 +1728,9 @@ tags: [excalidraw]
 		{
 			"id": "ogkdmtsV",
 			"type": "text",
-			"x": 539,
+			"x": 516,
 			"y": 1088,
-			"width": 64,
+			"width": 112,
 			"height": 23.168,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -1744,16 +1744,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 311343079,
-			"version": 10,
-			"versionNonce": 1465377668,
+			"version": 17,
+			"versionNonce": 1984220220,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797902641699,
-			"link": null,
+			"updated": 1797904193296,
 			"locked": false,
-			"text": "総資産で",
-			"rawText": "総資産で",
-			"originalText": "総資産で",
+			"text": "総資産を使って",
+			"rawText": "総資産を使って",
+			"originalText": "総資産を使って",
 			"fontSize": 16,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "center",
