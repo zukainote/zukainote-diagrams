@@ -36,6 +36,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [固定長期適合率](diagrams/a-life-planning/fixed-long-term-ratio/)
 - [売上債権回転期間](diagrams/a-life-planning/receivables-turnover-period/)
 - [経常運転資金](diagrams/a-life-planning/working-capital/)
+- [損益計算書（P/L）](diagrams/a-life-planning/profit-loss-statement/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -46,6 +47,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [固定長期適合率](diagrams/a-life-planning/fixed-long-term-ratio/)
 - [売上債権回転期間](diagrams/a-life-planning/receivables-turnover-period/)
 - [経常運転資金](diagrams/a-life-planning/working-capital/)
+- [損益計算書（P/L）](diagrams/a-life-planning/profit-loss-statement/)
 
 ## 利用について
 
