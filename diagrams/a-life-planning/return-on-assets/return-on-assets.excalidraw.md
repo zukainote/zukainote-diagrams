@@ -10,7 +10,7 @@ tags: [excalidraw]
 # Excalidraw Data
 
 ## Text Elements
-総資産利益率 ^ujOeHwdF
+総資産利益率（ROA） ^ujOeHwdF
 
 総資産利益率（％） ^KdnIizHJ
 
@@ -58,7 +58,7 @@ tags: [excalidraw]
 
 2.4回 ^2kPnR9zA
 
-総資産を使って ^fwuCRxGs
+総資産から ^fwuCRxGs
 
 どれだけ売上を生み出せるか ^9W8gqcWq
 
@@ -98,7 +98,7 @@ tags: [excalidraw]
 			"type": "text",
 			"x": 14,
 			"y": 24,
-			"width": 240,
+			"width": 399.79998779296875,
 			"height": 57.92,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -112,16 +112,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 40260663,
-			"version": 2,
-			"versionNonce": 1187560196,
+			"version": 3,
+			"versionNonce": 1774335420,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797901079924,
-			"link": null,
+			"updated": 1797915978388,
 			"locked": false,
-			"text": "総資産利益率",
-			"rawText": "総資産利益率",
-			"originalText": "総資産利益率",
+			"text": "総資産利益率（ROA）",
+			"rawText": "総資産利益率（ROA）",
+			"originalText": "総資産利益率（ROA）",
 			"fontSize": 40,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
@@ -1115,7 +1114,8 @@ tags: [excalidraw]
 			"index": "aP",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "psoKqzi4",
@@ -1361,7 +1361,8 @@ tags: [excalidraw]
 			"index": "aV",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "BzytPAns",
@@ -1484,9 +1485,9 @@ tags: [excalidraw]
 		{
 			"id": "fwuCRxGs",
 			"type": "text",
-			"x": 295,
+			"x": 311,
 			"y": 1088,
-			"width": 112,
+			"width": 80,
 			"height": 23.168,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -1500,15 +1501,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 69031718,
-			"version": 22,
-			"versionNonce": 1081698108,
+			"version": 13,
+			"versionNonce": 1168995588,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797904166928,
+			"updated": 1797902641699,
 			"locked": false,
-			"text": "総資産を使って",
-			"rawText": "総資産を使って",
-			"originalText": "総資産を使って",
+			"text": "総資産から",
+			"rawText": "総資産から",
+			"originalText": "総資産から",
 			"fontSize": 16,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "center",
@@ -1521,7 +1522,8 @@ tags: [excalidraw]
 			"index": "aZ",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "9W8gqcWq",
@@ -1563,7 +1565,8 @@ tags: [excalidraw]
 			"index": "aa",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "A4Yqj4JR",
@@ -1617,10 +1620,10 @@ tags: [excalidraw]
 			"roundness": null,
 			"seed": 313896508,
 			"version": 175,
-			"versionNonce": 1875714820,
+			"versionNonce": 2103136956,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797904207763,
+			"updated": 1797904359775,
 			"locked": false,
 			"text": "どれだけ利益を生み出せるか",
 			"rawText": "どれだけ利益を生み出せるか",
@@ -1637,7 +1640,8 @@ tags: [excalidraw]
 			"index": "abV",
 			"created": 1797902572525,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "dQAe6NXf",
@@ -1728,7 +1732,7 @@ tags: [excalidraw]
 		{
 			"id": "ogkdmtsV",
 			"type": "text",
-			"x": 516,
+			"x": 515,
 			"y": 1088,
 			"width": 112,
 			"height": 23.168,
@@ -1744,11 +1748,11 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 311343079,
-			"version": 17,
-			"versionNonce": 1984220220,
+			"version": 16,
+			"versionNonce": 588464516,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797904193296,
+			"updated": 1797904353577,
 			"locked": false,
 			"text": "総資産を使って",
 			"rawText": "総資産を使って",
@@ -1765,7 +1769,8 @@ tags: [excalidraw]
 			"index": "ae",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "D5gYAEZy",
@@ -1979,7 +1984,8 @@ tags: [excalidraw]
 			"index": "ak",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "Faqfycbs",
@@ -2053,7 +2059,8 @@ tags: [excalidraw]
 			"index": "am",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "rMiZSFAR",
@@ -2129,49 +2136,6 @@ tags: [excalidraw]
 			"created": null,
 			"labelPosition": null,
 			"baseFontSize": null
-		},
-		{
-			"id": "FlvbpaTI",
-			"type": "text",
-			"x": 491,
-			"y": 1154,
-			"width": 160,
-			"height": 23.168,
-			"angle": 0,
-			"strokeColor": "#1f2328",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 1,
-			"strokeStyle": "solid",
-			"roughness": 0,
-			"opacity": 100,
-			"groupIds": [],
-			"frameId": null,
-			"roundness": null,
-			"seed": 203427363,
-			"version": 3,
-			"versionNonce": 33076356,
-			"isDeleted": true,
-			"boundElements": [],
-			"updated": 1797902567963,
-			"link": null,
-			"locked": false,
-			"text": "どれだけ利益を生むか",
-			"rawText": "どれだけ利益を生むか",
-			"originalText": "どれだけ利益を生むか",
-			"fontSize": 16,
-			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
-			"textAlign": "center",
-			"verticalAlign": "top",
-			"containerId": null,
-			"lineHeight": 1.448,
-			"autoResize": true,
-			"baseline": 18,
-			"hasTextLink": false,
-			"index": "af",
-			"created": null,
-			"labelPosition": null,
-			"baseFontSize": null
 		}
 	],
 	"appState": {
@@ -2193,10 +2157,10 @@ tags: [excalidraw]
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": 703.8125,
-		"scrollY": -399.4453125,
+		"scrollX": 814.544496019924,
+		"scrollY": 183.2855553651977,
 		"zoom": {
-			"value": 1
+			"value": 0.869707
 		},
 		"currentItemRoundness": "round",
 		"gridSize": 20,
