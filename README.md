@@ -40,6 +40,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [売上高利益率](diagrams/a-life-planning/sales-profit-margin/)
 - [総資産回転率](diagrams/a-life-planning/total-asset-turnover/)
 - [総資産利益率](diagrams/a-life-planning/return-on-assets/)
+- [自己資本利益率](diagrams/a-life-planning/return-on-equity/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -54,6 +55,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [売上高利益率](diagrams/a-life-planning/sales-profit-margin/)
 - [総資産回転率](diagrams/a-life-planning/total-asset-turnover/)
 - [総資産利益率](diagrams/a-life-planning/return-on-assets/)
+- [自己資本利益率](diagrams/a-life-planning/return-on-equity/)
 
 ## 利用について
 
