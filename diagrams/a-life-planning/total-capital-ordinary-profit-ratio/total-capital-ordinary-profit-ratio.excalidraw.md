@@ -44,7 +44,7 @@ tags: [excalidraw]
 
 18.0％ ^X8yy6Skh
 
-総資本利益率を2つの視点から見る ^a8OG5A2Z
+総資本経常利益率を2つの視点から見る ^a8OG5A2Z
 
 総資本経常利益率 ＝ 売上高経常利益率 × 総資本回転率 ^psoKqzi4
 
@@ -294,7 +294,8 @@ tags: [excalidraw]
 			"index": "a4",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "sEvBLeFk",
@@ -1097,7 +1098,7 @@ tags: [excalidraw]
 			"type": "text",
 			"x": 26,
 			"y": 948,
-			"width": 463.3499755859375,
+			"width": 523.3499755859375,
 			"height": 43.44,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -1111,15 +1112,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 226604992,
-			"version": 3,
-			"versionNonce": 237021500,
+			"version": 11,
+			"versionNonce": 101120700,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797919253495,
+			"updated": 1797919945929,
 			"locked": false,
-			"text": "総資本利益率を2つの視点から見る",
-			"rawText": "総資本利益率を2つの視点から見る",
-			"originalText": "総資本利益率を2つの視点から見る",
+			"text": "総資本経常利益率を2つの視点から見る",
+			"rawText": "総資本経常利益率を2つの視点から見る",
+			"originalText": "総資本経常利益率を2つの視点から見る",
 			"fontSize": 30,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
@@ -1378,7 +1379,8 @@ tags: [excalidraw]
 			"index": "aV",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "BzytPAns",
@@ -1581,7 +1583,8 @@ tags: [excalidraw]
 			"index": "aa",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "A4Yqj4JR",
@@ -1999,7 +2002,8 @@ tags: [excalidraw]
 			"index": "ak",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "xhuuuy6m",
@@ -2171,10 +2175,10 @@ tags: [excalidraw]
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": 679.8125000000001,
-		"scrollY": 62.054687500000114,
+		"scrollX": 682.8603677537382,
+		"scrollY": -147.066471464222,
 		"zoom": {
-			"value": 1
+			"value": 0.834689
 		},
 		"currentItemRoundness": "round",
 		"gridSize": 20,
