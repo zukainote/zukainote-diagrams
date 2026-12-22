@@ -18,7 +18,7 @@ tags: [excalidraw]
 
 総資産が1年間に何回転して、売上高を生み出したかを見る ^GWC5wplW
 
-使う数字（これまでの例） ^5A7eIWYv
+使う数字（例） ^5A7eIWYv
 
 単位：万円 ^EXefqReT
 
@@ -281,7 +281,8 @@ tags: [excalidraw]
 			"index": "a4",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "sEvBLeFk",
@@ -320,7 +321,7 @@ tags: [excalidraw]
 			"type": "text",
 			"x": 36,
 			"y": 258,
-			"width": 240,
+			"width": 140,
 			"height": 28.96,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -334,16 +335,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 376001183,
-			"version": 2,
-			"versionNonce": 1811403908,
+			"version": 7,
+			"versionNonce": 1617151676,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1797900638269,
-			"link": null,
+			"updated": 1797901369713,
 			"locked": false,
-			"text": "使う数字（これまでの例）",
-			"rawText": "使う数字（これまでの例）",
-			"originalText": "使う数字（これまでの例）",
+			"text": "使う数字（例）",
+			"rawText": "使う数字（例）",
+			"originalText": "使う数字（例）",
 			"fontSize": 20,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
@@ -847,7 +847,8 @@ tags: [excalidraw]
 			"index": "aI",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "XYToGwbb",
@@ -1772,7 +1773,8 @@ tags: [excalidraw]
 			"index": "af",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "D5gYAEZy",
@@ -1869,8 +1871,8 @@ tags: [excalidraw]
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": 784.1534967865314,
-		"scrollY": -116.05496580086803,
+		"scrollX": 750.4704757455085,
+		"scrollY": 12.157823968185884,
 		"zoom": {
 			"value": 0.920345
 		},
