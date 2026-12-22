@@ -19,7 +19,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [フラット35 - 返済方法と金利引下げ制度](diagrams/a-life-planning/flat35-repayment-rate/)
 - [住宅ローンの金利と返済ルール](diagrams/a-life-planning/mortgage-rate-types/)
 - [住宅ローンの金利タイプ](diagrams/a-life-planning/mortgage-rate-types-fp3/)
--  [住宅ローンの返済方法](diagrams/a-life-planning/mortgage-repayment-methods/)
+- [住宅ローンの返済方法](diagrams/a-life-planning/mortgage-repayment-methods/)
 - [団体信用生命保険](diagrams/a-life-planning/group-credit-life-insurance/)
 - [財形貯蓄制度](diagrams/a-life-planning/zaikei-savings/)
 - [リバースモーゲージとリ・バース60](diagrams/a-life-planning/reverse-mortgage-rebirth60/)
@@ -28,9 +28,9 @@ ObsidianとExcalidrawで図解に整理しています。
 - [奨学金制度 - 貸与型と給付型](diagrams/a-life-planning/scholarship-loan-and-grant-types/)
 - [奨学金制度 - 給付型の支援（返還不要）](diagrams/a-life-planning/scholarship-support-system/)
 - [奨学金制度 - 貸与型の支援（返還が必要）](diagrams/a-life-planning/scholarship-loan-types/)
--  [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
--  [自己資本比率](diagrams/a-life-planning/equity-ratio/)
--  [流動比率](diagrams/a-life-planning/current-ratio/)
+- [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
+- [自己資本比率](diagrams/a-life-planning/equity-ratio/)
+- [流動比率](diagrams/a-life-planning/current-ratio/)
 - [当座比率](diagrams/a-life-planning/quick-ratio/)
 - [固定比率](diagrams/a-life-planning/fixed-ratio/)
 - [固定長期適合率](diagrams/a-life-planning/fixed-long-term-ratio/)
@@ -38,6 +38,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [経常運転資金](diagrams/a-life-planning/working-capital/)
 - [損益計算書（P/L）](diagrams/a-life-planning/profit-loss-statement/)
 - [売上高利益率](diagrams/a-life-planning/sales-profit-margin/)
+- [総資産回転率](diagrams/a-life-planning/total-asset-turnover/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -50,6 +51,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [経常運転資金](diagrams/a-life-planning/working-capital/)
 - [損益計算書（P/L）](diagrams/a-life-planning/profit-loss-statement/)
 - [売上高利益率](diagrams/a-life-planning/sales-profit-margin/)
+- [総資産回転率](diagrams/a-life-planning/total-asset-turnover/)
 
 ## 利用について
 
