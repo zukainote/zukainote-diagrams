@@ -41,6 +41,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [総資産回転率](diagrams/a-life-planning/total-asset-turnover/)
 - [総資産利益率](diagrams/a-life-planning/return-on-assets/)
 - [自己資本利益率](diagrams/a-life-planning/return-on-equity/)
+- [総資本経常利益率](diagrams/a-life-planning/total-capital-ordinary-profit-ratio/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -56,6 +57,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [総資産回転率](diagrams/a-life-planning/total-asset-turnover/)
 - [総資産利益率](diagrams/a-life-planning/return-on-assets/)
 - [自己資本利益率](diagrams/a-life-planning/return-on-equity/)
+- [総資本経常利益率](diagrams/a-life-planning/total-capital-ordinary-profit-ratio/)
 
 ## 利用について
 
