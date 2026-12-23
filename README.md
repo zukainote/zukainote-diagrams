@@ -45,6 +45,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [変動損益計算書](diagrams/a-life-planning/variable-income-statement/)
 - [限界利益](diagrams/a-life-planning/contribution-margin/)
 - [限界利益率](diagrams/a-life-planning/contribution-margin-ratio/)
+- [損益分岐点売上高](diagrams/a-life-planning/break-even-sales/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -64,6 +65,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [変動損益計算書](diagrams/a-life-planning/variable-income-statement/)
 - [限界利益](diagrams/a-life-planning/contribution-margin/)
 - [限界利益率](diagrams/a-life-planning/contribution-margin-ratio/)
+- [損益分岐点売上高](diagrams/a-life-planning/break-even-sales/)
 
 ## 利用について
 
