@@ -70,7 +70,7 @@ tags: [excalidraw]
 
 500 × 40％ ＝ 200 ^D5gYAEZy
 
-経営安全率との違い ^ieTpkf01
+安全余裕率（経営安全率）との違い ^ieTpkf01
 
 安全余裕額 ^p7twaxDF
 
@@ -78,13 +78,14 @@ tags: [excalidraw]
 
 500万円 ^rMiZSFAR
 
-経営安全率 ^obiwgZIM
+安全余裕率
+（経営安全率） ^obiwgZIM
 
 割合で見る ^TpeqTmT8
 
 500 ÷ 2,400 × 100 ＝ 約20.8％ ^xDQVMNej
 
-経営安全率 ＝ 安全余裕額 ÷ 現在の売上高 × 100 ^UsJadqPQ
+安全余裕率（経営安全率） ＝ 安全余裕額 ÷ 現在の売上高 × 100 ^UsJadqPQ
 
 見方 ^reF99x45
 
@@ -102,7 +103,7 @@ tags: [excalidraw]
 
 安全余裕額が大きいほど、売上減少に対する金額面の余裕が大きい ^ay5Z18pg
 
-経営安全率も合わせて見ると、売上規模に対する余裕も分かる ^GQ6SOVCI
+安全余裕率（経営安全率）も合わせて見ると、売上規模に対する余裕も分かる ^GQ6SOVCI
 
 水準は業種によって異なる ^Wo5OshpN
 
@@ -278,8 +279,8 @@ tags: [excalidraw]
 			"type": "text",
 			"x": 26,
 			"y": 204,
-			"width": 657.1835937499999,
-			"height": 25.718968750000002,
+			"width": 657.1201171875,
+			"height": 25.718968750000005,
 			"angle": 0,
 			"strokeColor": "#1f2328",
 			"backgroundColor": "transparent",
@@ -313,7 +314,8 @@ tags: [excalidraw]
 			"index": "a4",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "sEvBLeFk",
@@ -1119,7 +1121,8 @@ tags: [excalidraw]
 			"index": "aO",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "a8OG5A2Z",
@@ -1438,7 +1441,8 @@ tags: [excalidraw]
 			"index": "aW",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "W6NwpiCU",
@@ -1869,7 +1873,7 @@ tags: [excalidraw]
 			"type": "text",
 			"x": 26,
 			"y": 1528,
-			"width": 270,
+			"width": 480,
 			"height": 43.44,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -1883,16 +1887,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 719990381,
-			"version": 2,
-			"versionNonce": 1140100585,
+			"version": 3,
+			"versionNonce": 1382088649,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1798003514301,
-			"link": null,
+			"updated": 1798006884917,
 			"locked": false,
-			"text": "経営安全率との違い",
-			"rawText": "経営安全率との違い",
-			"originalText": "経営安全率との違い",
+			"text": "安全余裕率（経営安全率）との違い",
+			"rawText": "安全余裕率（経営安全率）との違い",
+			"originalText": "安全余裕率（経営安全率）との違い",
 			"fontSize": 30,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
@@ -2112,7 +2115,7 @@ tags: [excalidraw]
 			"x": 24,
 			"y": 1670,
 			"width": 170,
-			"height": 86,
+			"height": 84.84374999999999,
 			"angle": 0,
 			"strokeColor": "#d1d5db",
 			"backgroundColor": "#f9fafb",
@@ -2125,8 +2128,8 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 744453270,
-			"version": 2,
-			"versionNonce": 229509769,
+			"version": 22,
+			"versionNonce": 709151911,
 			"isDeleted": false,
 			"boundElements": [
 				{
@@ -2134,7 +2137,7 @@ tags: [excalidraw]
 					"id": "obiwgZIM"
 				}
 			],
-			"updated": 1798003514301,
+			"updated": 1798006915308,
 			"link": null,
 			"locked": false,
 			"customData": {
@@ -2147,10 +2150,10 @@ tags: [excalidraw]
 		{
 			"id": "obiwgZIM",
 			"type": "text",
-			"x": 64,
-			"y": 1699.968,
-			"width": 90,
-			"height": 26.064,
+			"x": 46,
+			"y": 1686.357875,
+			"width": 126,
+			"height": 52.128,
 			"angle": 0,
 			"strokeColor": "#1f2328",
 			"backgroundColor": "transparent",
@@ -2163,16 +2166,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 672405543,
-			"version": 2,
-			"versionNonce": 1945403015,
+			"version": 26,
+			"versionNonce": 963813319,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1798003514301,
-			"link": null,
+			"updated": 1798006915309,
 			"locked": false,
-			"text": "経営安全率",
-			"rawText": "経営安全率",
-			"originalText": "経営安全率",
+			"text": "安全余裕率\n（経営安全率）",
+			"rawText": "安全余裕率\n（経営安全率）",
+			"originalText": "安全余裕率\n（経営安全率）",
 			"fontSize": 18,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "center",
@@ -2309,8 +2311,8 @@ tags: [excalidraw]
 			"id": "UsJadqPQ",
 			"type": "text",
 			"x": 26,
-			"y": 1774,
-			"width": 394.46990966796875,
+			"y": 1773,
+			"width": 520.4699096679688,
 			"height": 26.064,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -2324,16 +2326,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 725535576,
-			"version": 2,
-			"versionNonce": 986564807,
+			"version": 11,
+			"versionNonce": 469245767,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1798003514301,
-			"link": null,
+			"updated": 1798006933570,
 			"locked": false,
-			"text": "経営安全率 ＝ 安全余裕額 ÷ 現在の売上高 × 100",
-			"rawText": "経営安全率 ＝ 安全余裕額 ÷ 現在の売上高 × 100",
-			"originalText": "経営安全率 ＝ 安全余裕額 ÷ 現在の売上高 × 100",
+			"text": "安全余裕率（経営安全率） ＝ 安全余裕額 ÷ 現在の売上高 × 100",
+			"rawText": "安全余裕率（経営安全率） ＝ 安全余裕額 ÷ 現在の売上高 × 100",
+			"originalText": "安全余裕率（経営安全率） ＝ 安全余裕額 ÷ 現在の売上高 × 100",
 			"fontSize": 18,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
@@ -2961,14 +2962,15 @@ tags: [excalidraw]
 			"index": "b09",
 			"created": null,
 			"labelPosition": null,
-			"baseFontSize": null
+			"baseFontSize": null,
+			"link": null
 		},
 		{
 			"id": "GQ6SOVCI",
 			"type": "text",
 			"x": 26,
 			"y": 2198,
-			"width": 504,
+			"width": 630,
 			"height": 26.064,
 			"angle": 0,
 			"strokeColor": "#1f2328",
@@ -2982,15 +2984,15 @@ tags: [excalidraw]
 			"frameId": null,
 			"roundness": null,
 			"seed": 42462479,
-			"version": 3,
-			"versionNonce": 1702602343,
+			"version": 9,
+			"versionNonce": 1889367497,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1798004409721,
+			"updated": 1798006948663,
 			"locked": false,
-			"text": "経営安全率も合わせて見ると、売上規模に対する余裕も分かる",
-			"rawText": "経営安全率も合わせて見ると、売上規模に対する余裕も分かる",
-			"originalText": "経営安全率も合わせて見ると、売上規模に対する余裕も分かる",
+			"text": "安全余裕率（経営安全率）も合わせて見ると、売上規模に対する余裕も分かる",
+			"rawText": "安全余裕率（経営安全率）も合わせて見ると、売上規模に対する余裕も分かる",
+			"originalText": "安全余裕率（経営安全率）も合わせて見ると、売上規模に対する余裕も分かる",
 			"fontSize": 18,
 			"fontFamily": "com.sketch-your-mind.excalidraw.vault:ZenMaruGothic-Regular@d1e5d9a182b5a6a64609ce237a3d44cd9a7eee588b74893b3ebe2c90caaac11d",
 			"textAlign": "left",
@@ -3068,8 +3070,8 @@ tags: [excalidraw]
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": 672.8125000000002,
-		"scrollY": -1371.4453125,
+		"scrollX": 585.8125,
+		"scrollY": 498.8346875,
 		"zoom": {
 			"value": 1
 		},
