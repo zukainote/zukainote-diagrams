@@ -47,6 +47,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [限界利益率](diagrams/a-life-planning/contribution-margin-ratio/)
 - [損益分岐点売上高](diagrams/a-life-planning/break-even-sales/)
 -  [損益分岐点比率](diagrams/a-life-planning/break-even-ratio/)
+-  [安全余裕額](diagrams/a-life-planning/margin-of-safety-amount/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
@@ -68,6 +69,7 @@ ObsidianとExcalidrawで図解に整理しています。
 - [限界利益率](diagrams/a-life-planning/contribution-margin-ratio/)
 - [損益分岐点売上高](diagrams/a-life-planning/break-even-sales/)
 -  [損益分岐点比率](diagrams/a-life-planning/break-even-ratio/)
+-  [安全余裕額](diagrams/a-life-planning/margin-of-safety-amount/)
 
 ## 利用について
 
