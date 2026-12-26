@@ -50,6 +50,7 @@ ObsidianとExcalidrawで図解に整理しています。
 -  [安全余裕額](diagrams/a-life-planning/margin-of-safety-amount/)
 - [安全余裕率（経営安全率）](diagrams/a-life-planning/margin-of-safety-ratio/)
 - [キャッシュ・フロー計算書](diagrams/a-life-planning/cash-flow-statement/)
+- [セーフティネット保証制度（信用保証協会）](diagrams/a-life-planning/safety-net-guarantee/)
 
 ### D. タックスプランニング
 - [貸借対照表（B/S）](diagrams/a-life-planning/balance-sheet/)
