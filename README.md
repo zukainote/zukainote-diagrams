@@ -74,6 +74,7 @@ ObsidianとExcalidrawで図解に整理しています。
 -  [安全余裕額](diagrams/a-life-planning/margin-of-safety-amount/)
 - [安全余裕率（経営安全率）](diagrams/a-life-planning/margin-of-safety-ratio/)
 - [キャッシュ・フロー計算書](diagrams/a-life-planning/cash-flow-statement/)
+- [経営セーフティ共済（中小企業倒産防止共済）](diagrams/d-tax-planning/keiei-safety-kyosai/)
 
 ## 利用について
 
@@ -85,3 +86,4 @@ ObsidianとExcalidrawで図解に整理しています。
 数値や制度は公式資料で確認し、各図解のフォルダに最終確認日と出典を記しています
 （記事が準備中の図解は、公開時に確認して記します）。
 内容は最終確認日時点の情報です。制度の詳細は公式情報をご確認ください。
+- 
